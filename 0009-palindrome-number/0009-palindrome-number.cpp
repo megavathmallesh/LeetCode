@@ -1,20 +1,21 @@
 class Solution {
 public:
     bool isPalindrome(int x) {
-        string s = to_string(x);
-
-        int left = 0;
-        int right = s.size()-1;
-
-        while(left < right) {
-            if(s[left] == s[right]){
-                left++;
-                right--;
-            }
-            else{
-                return false;
-            }
+        if(x < 0) {
+            return false;
         }
-        return true;
+
+        int original = x;
+        long long rev = 0;
+
+        while(x > 0) {
+            int digit = x % 10;
+
+            rev = rev * 10 + digit;
+
+            x = x / 10;
+        }
+
+        return original == rev;
     }
 };
