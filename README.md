@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/megavathmallesh/LeetCode/tree/master/0001-two-sum) |
+| [0136-single-number](https://github.com/megavathmallesh/LeetCode/tree/master/0136-single-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/megavathmallesh/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/megavathmallesh/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/megavathmallesh/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -43,4 +44,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/megavathmallesh/LeetCode/tree/master/1672-richest-customer-wealth) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/megavathmallesh/LeetCode/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
